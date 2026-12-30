@@ -3,6 +3,10 @@
 A lightweight, frosted-glass AI reply assistant for **Outlook Desktop** on Windows.  
 Click **Reply**, watch a concise draft stream in with a monochrome border sweep, tweak it with a one-line steer bar if you want, and press **`Space`** or **`Enter`** to drop it straight into your email.
 
+<p align="center">
+  <img src="assets/preview.png" alt="Outlook Glass Reply Overlay preview" width="760">
+</p>
+
 ---
 
 ## ✨ Features
@@ -115,6 +119,8 @@ Place your `.env` file next to `dist\OutlookReplyOverlay.exe`, launch it, and to
 
 ```text
 outlook_helper/
+├── assets/
+│   └── preview.png            # Preview screenshot for README
 ├── outlook_glass_overlay.py   # Main PySide6 frosted-glass overlay + tray app
 ├── outlook_helper.py          # Lightweight legacy tkinter version
 ├── setup_key.py               # Hidden-input helper to save LLM_API_KEY to .env
